@@ -1,0 +1,43 @@
+:root {
+  /* Quiet Luxury + Royal Heritage Palette */
+  --bg-ivory: #FAF7F2;
+  --bg-ivory-warm: #F4EFE6;
+  --bg-surface: #FFFFFF;
+  --bg-plum-deep: #261023;
+  --bg-plum-dark: #190A17;
+  --bg-plum-soft: #3B1B36;
+
+  --text-primary: #1B1419;
+  --text-secondary: #5C4E57;
+  --text-muted: #8A7B84;
+  --text-on-dark: #FAF7F2;
+  --text-on-dark-muted: rgba(250, 247, 242, 0.72);
+
+  /* Brand Accents drawn from Libas Fashion's actual identity */
+  --accent-gold: #C89B4B;
+  --accent-gold-light: #E6C88A;
+  --accent-rose: #C42B6D;
+  --accent-rose-soft: #F9EBF1;
+
+  --border-subtle: rgba(27, 20, 25, 0.09);
+  --border-gold: rgba(200, 155, 75, 0.35);
+
+  /* Typography */
+  --font-serif: 'Cormorant Garamond', Georgia, serif;
+  --font-sans: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, sans-serif;
+  --font-hindi: 'Noto Sans Devanagari', sans-serif;
+
+  /* Radii & Shadows */
+  --radius-xs: 4px;
+  --radius-sm: 8px;
+  --radius-md: 14px;
+  --radius-lg: 22px;
+  --radius-pill: 999px;
+
+  --shadow-soft: 0 10px 30px rgba(27, 20, 25, 0.06);
+  --shadow-elevated: 0 24px 60px rgba(27, 20, 25, 0.12);
+  --shadow-gold: 0 12px 32px rgba(200, 155, 75, 0.18);
+
+  --container-max: 1380px;
+  --transition-smooth: cubic-bezier(0.22, 1, 0.36, 1);
+}
